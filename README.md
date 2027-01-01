@@ -84,3 +84,9 @@ Numbers in the manuscript are inserted by `scripts/fill_manuscript.py` from thes
 
 `data_card.md` · `model_card.md` · `ethics_statement.md` · `ai_use_disclosure.md` ·
 `failure_log.md` · `literature_matrix.md` · `reproducibility_checklist.md`
+
+## Licence
+
+The code in `src/`, `scripts/`, `tests/` and `notebooks/` is under the [MIT licence](LICENSE). The licence doesn't
+cover the paper and slides, or the tweets, translations and predictions, which come from datasets and
+models with their own terms. See [Data access](#data-access).
